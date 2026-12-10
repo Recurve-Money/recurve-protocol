@@ -33,6 +33,9 @@ that cost nothing when the agent behaves:
 
 ## Why slashed stake is burned
 
+As deployed nothing calls `convict()`, so no stake is slashed today; see Known limitations.
+This is why the function burns what it takes.
+
 `convict()` sends slashed stake to a burn address rather than distributing it to the
 watchers who blocked correctly.
 
@@ -105,8 +108,8 @@ $RECURVE later, once, with `setStakeToken`.
 
 ## Deployment addresses
 
-`addresses/46630.json` is the testnet fund. `addresses/4663.json` is written when the
-mainnet fund is deployed.
+`addresses/4663.json` is the Recurve Fund on Robinhood Chain mainnet, live since 2026-12-10.
+`addresses/46630.json` is the testnet fund.
 
 ## Security
 

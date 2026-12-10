@@ -1,0 +1,20 @@
+{
+  "chainId": 4663,
+  "name": "Robinhood Chain",
+  "deployedAt": "2026-12-10",
+  "deployer": "0x56d89b63192677c72fcf4c9cb64de592f2833a63",
+  "RecurveToken": "",
+  "agent": "0xef96555d15025d80067b20b2c6a2fa131c956e96",
+  "vaults": [
+    {
+      "slug": "main",
+      "name": "Recurve Fund",
+      "symbol": "rvFUND",
+      "WatcherRegistry": "0x29d12821194657317db299b0c1309d5402c4a33c",
+      "RecurveVault": "0xa755a744bf7c936b7dec4ea77f83c55d9b34148c",
+      "RecurveGovernor": "0xb9dbadfb6f9f5f6a3f52854cc45601d89715f05a",
+      "deployBlock": 134794742,
+      "PortfolioStrategy": "0xead4ad3c1aac0599edd81d0a3d58c9875eb3500c"
+    }
+  ]
+}
