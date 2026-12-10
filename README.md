@@ -117,7 +117,8 @@ The contracts have not been independently audited; treat anything you deploy fro
 repository as unaudited. What they do not do is listed plainly under
 [Known limitations](https://www.recurvemoney.xyz/docs/contracts#limitations).
 
-Report anything you find to **security@recurvemoney.xyz** rather than opening an issue.
+Report anything you find to the team in a private message on
+[Discord](https://discord.com/invite/SXMwpGcGC3) rather than in a public channel or an issue.
 
 ## License
 
